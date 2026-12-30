@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository has moved.** The plugin is now part of the
+> [NetBeans plugin collection](https://github.com/Chris2011/netbeans-plugin-collection/tree/main/ide/Github-Repository-Viewer): development and new releases go on there.
+> This repository gets no more updates. Please report problems in the
+> [issues of the collection](https://github.com/Chris2011/netbeans-plugin-collection/issues).
+
 # Github-Repository-Viewer for Netbeans
 
 With this plugin, you can see all your git repositories in one window in netbeans.
